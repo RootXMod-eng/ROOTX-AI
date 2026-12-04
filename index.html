@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#080808">
+  <title>ROOTX AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <main class="app">
+
+    <header class="header">
+      <h1>ROOTX <span>AI</span></h1>
+      <p>Independent Artificial Intelligence</p>
+    </header>
+
+    <nav class="navigation">
+      <button id="chatTab" class="active">AI CHAT</button>
+      <button id="imageTab">AI IMAGE</button>
+    </nav>
+
+    <!-- AI CHAT -->
+    <section id="chatSection" class="section">
+
+      <div id="messages" class="messages"
+           aria-live="polite">
+      </div>
+
+      <form id="chatForm">
+        <textarea
+          id="chatInput"
+          placeholder="Ask ROOTX AI anything..."
+          rows="2"
+          required>
+        </textarea>
+
+        <button type="submit" id="sendButton">
+          Send
+        </button>
+      </form>
+
+      <p id="chatStatus" class="status"
+         aria-live="polite"></p>
+
+    </section>
+
+    <!-- AI IMAGE GENERATOR -->
+    <section id="imageSection" class="section hidden">
+
+      <textarea
+        id="imagePrompt"
+        placeholder="Describe the image you want to create..."
+        rows="3">
+      </textarea>
+
+      <button id="generateImage" type="button">
+        Generate Image
+      </button>
+
+      <p id="imageStatus" class="status"
+         aria-live="polite"></p>
+
+      <div id="imageResult">
+        <img id="generatedImage"
+             alt="AI generated image"
+             hidden>
+      </div>
+
+    </section>
+
+    <footer>
+      ROOTX AI · Built by RootXMod
+    </footer>
+
+  </main>
+
+  <script src="app.js"></script>
+
+</body>
+</html>
